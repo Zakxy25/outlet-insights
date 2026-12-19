@@ -1,0 +1,15 @@
+﻿SAMPLE CAFE - INVENTED EXAMPLE,,,,,,,,
+Item Wise Bill Report,,,,,,,,
+From 15/12/2026 To 16/12/2026,,,,,,,,
+,,,,,,,,
+Bill No,Bill Date & Time,Item Name,Item Group,Qty,Rate,Net Amount,Pay Mode,Order Type
+A1001,15/12/2026 09:12 AM,Cappuccino,Hot Coffee,1,190,₹190.00,UPI - PhonePe,Dine In
+A1001,15/12/2026 09:12 AM,Cappuccino,Hot Coffee,1,190,₹190.00,UPI - PhonePe,Dine In
+A1002,15/12/2026 01:40 PM,Paneer Tikka Sandwich,Sandwiches,6,230,"₹1,380.00",Card,Take Away
+A1003,15/12/2026 05:05 PM,Cold Coffee,Cold Beverages,2,220,₹440.00,Online,Swiggy
+A1004,15/12/2026 05:30 PM,Cold Coffee,Cold Beverages,-1,220,-₹220.00,Cash,Dine In
+,,Total,,9,,"₹1,980.00",,
+,,,,,,,,
+A1005,16/12/2026 10:15 AM,Butter Croissant,Bakery,2,140,₹280.00,Cash,Dine In
+A1006,16/12/2026 07:20 PM,Chocolate Muffin,Bakery,1,150,₹150.00,Online,Zomato
+Grand Total,,,,12,,"₹2,410.00",,

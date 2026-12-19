@@ -1,0 +1,22 @@
+Item,Category,Selling Price (Rs),Unit Cost (Rs),Perishable (1=yes)
+Cappuccino,Hot Coffee,220,55,0
+Cafe Latte,Hot Coffee,230,58,0
+Americano,Hot Coffee,190,40,0
+Espresso,Hot Coffee,150,30,0
+Hazelnut Latte,Hot Coffee,260,70,0
+Cold Coffee,Cold Coffee,250,60,0
+Iced Americano,Cold Coffee,210,45,0
+Frappe Mocha,Cold Coffee,290,80,0
+Masala Chai,Tea,140,25,0
+Iced Lemon Tea,Tea,180,35,0
+Hot Chocolate,Other Beverages,240,65,0
+Veg Club Sandwich,Food,240,85,1
+Paneer Tikka Sandwich,Food,260,95,1
+Chicken Sandwich,Food,280,110,1
+Garlic Bread,Food,170,45,1
+Penne Arrabbiata,Food,290,90,1
+Chocolate Muffin,Bakery,150,50,1
+Blueberry Muffin,Bakery,160,55,1
+Croissant,Bakery,140,48,1
+Brownie,Bakery,170,52,1
+Cheesecake Slice,Bakery,280,110,1

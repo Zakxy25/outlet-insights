@@ -1,0 +1,43 @@
+﻿Outlet,Bill No,Date,Item,Category,Quantity,Rate,Discount,Amount,Payment Mode,Channel
+Outlet 2 - Old Town,MN/1001,21/08/2026 19:27,Cappuccino,Hot Coffee,2,220,0.0,₹440.00,Card,Take Away
+Outlet 2 - Old Town,MN/1001,21/08/2026 19:27,Americano,Hot Coffee,1,190,0.0,₹190.00,Card,Take Away
+Outlet 2 - Old Town,MN/1002,21/08/2026 19:38,Hot Chocolate,Other Beverages,2,240,0.0,₹480.00,Card,Dine In
+Outlet 2 - Old Town,MN/1003,21/08/2026 15:47,Cold Coffee,Cold Coffee,1,250,0.0,₹250.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1003,21/08/2026 15:47,Masala Chai,Tea,2,140,0.0,₹280.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1003,21/08/2026 15:47,Cold Coffee,Cold Coffee,1,250,0.0,₹250.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1004,21/08/2026 09:45,Hot Chocolate,Other Beverages,1,240,0.0,₹240.00,Card,Dine In
+Outlet 2 - Old Town,MN/1004,21/08/2026 09:45,Penne Arrabbiata,Food,1,290,0.0,₹290.00,Card,Dine In
+Outlet 2 - Old Town,MN/1005,21/08/2026 17:00,Cafe Latte,Hot Coffee,2,230,0.0,₹460.00,Cash,Dine In
+Outlet 2 - Old Town,MN/1005,21/08/2026 17:00,Cafe Latte,Hot Coffee,2,230,0.0,₹460.00,Cash,Dine In
+Outlet 2 - Old Town,MN/1005,21/08/2026 17:00,Chicken Sandwich,Food,2,280,0.0,₹560.00,Cash,Dine In
+Outlet 2 - Old Town,MN/1006,21/08/2026 09:48,Frappe Mocha,Cold Coffee,2,290,0.0,₹580.00,Card,Dine In
+Outlet 2 - Old Town,MN/1006,21/08/2026 09:48,Veg Club Sandwich,Food,1,240,0.0,₹240.00,Card,Dine In
+Outlet 2 - Old Town,MN/1006,21/08/2026 09:48,Iced Americano,Cold Coffee,1,210,0.0,₹210.00,Card,Dine In
+Outlet 2 - Old Town,MN/1007,21/08/2026 20:10,Iced Americano,Cold Coffee,1,210,0.0,₹210.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1007,21/08/2026 20:10,Paneer Tikka Sandwich,Food,1,260,0.0,₹260.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1007,21/08/2026 20:10,Cappuccino,Hot Coffee,1,220,0.0,₹220.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1008,21/08/2026 17:37,Cold Coffee,Cold Coffee,1,250,0.0,₹250.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1009,21/08/2026 20:23,Paneer Tikka Sandwich,Food,1,260,0.0,₹260.00,Cash,Zomato
+Outlet 2 - Old Town,MN/1010,21/08/2026 12:48,Chocolate Muffin,Bakery,1,150,0.0,₹150.00,Card,Dine In
+Outlet 2 - Old Town,MN/1010,21/08/2026 12:48,Garlic Bread,Food,1,170,0.0,₹170.00,Card,Dine In
+Outlet 2 - Old Town,MN/1011,21/08/2026 19:11,Hazelnut Latte,Hot Coffee,1,260,0.0,₹260.00,Cash,Dine In
+Outlet 2 - Old Town,MN/1012,21/08/2026 13:58,Hazelnut Latte,Hot Coffee,1,260,0.0,₹260.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1012,21/08/2026 13:58,Chocolate Muffin,Bakery,1,150,0.0,₹150.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1012,21/08/2026 13:58,Cappuccino,Hot Coffee,1,220,0.0,₹220.00,UPI,Take Away
+Outlet 2 - Old Town,MN/1013,21/08/2026 14:44,Brownie,Bakery,1,170,0.0,₹170.00,Card,Take Away
+Outlet 2 - Old Town,MN/1013,21/08/2026 14:44,Americano,Hot Coffee,2,190,0.0,₹380.00,Card,Take Away
+Outlet 2 - Old Town,MN/1014,21/08/2026 18:39,Cold Coffee,Cold Coffee,1,250,0.0,₹250.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1015,21/08/2026 18:51,Iced Americano,Cold Coffee,1,210,21.0,₹189.00,Card,Swiggy
+Outlet 2 - Old Town,MN/1016,21/08/2026 13:16,Cafe Latte,Hot Coffee,1,230,0.0,₹230.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1017,21/08/2026 17:42,Cafe Latte,Hot Coffee,1,230,0.0,₹230.00,UPI,Swiggy
+Outlet 2 - Old Town,MN/1018,21/08/2026 20:23,Cheesecake Slice,Bakery,1,280,28.0,₹252.00,Card,Swiggy
+Outlet 2 - Old Town,MN/1018,21/08/2026 20:23,Espresso,Hot Coffee,1,150,0.0,₹150.00,Card,Swiggy
+Outlet 2 - Old Town,MN/1019,21/08/2026 22:35,Croissant,Bakery,2,140,0.0,₹280.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1020,21/08/2026 17:28,Frappe Mocha,Cold Coffee,1,290,0.0,₹290.00,UPI,Dine In
+Outlet 2 - Old Town,MN/1021,21/08/2026 18:10,Iced Americano,Cold Coffee,1,210,0.0,₹210.00,Card,Zomato
+Outlet 2 - Old Town,MN/1021,21/08/2026 18:10,Veg Club Sandwich,Food,1,240,0.0,₹240.00,Card,Zomato
+Outlet 2 - Old Town,MN/1022,21/08/2026 21:52,Iced Lemon Tea,Tea,2,180,0.0,₹360.00,Card,Zomato
+Outlet 2 - Old Town,MN/1022,21/08/2026 21:52,Cappuccino,Hot Coffee,2,220,0.0,₹440.00,Card,Zomato
+Outlet 2 - Old Town,MN/1979,01/09/2026 17:38,Americano,Hot Coffee,-1,190,0.0,₹-190.00,UPI,Dine In
+Outlet 2 - Old Town,MN/5683,18/10/2026 14:25,Iced Lemon Tea,Tea,-1,180,0.0,₹-180.00,Card,Take Away
+Outlet 2 - Old Town,MN/9435,30/11/2026 18:00,Chocolate Muffin,Bakery,-1,150,0.0,₹-150.00,UPI,Take Away

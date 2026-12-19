@@ -1,0 +1,20 @@
+[server]
+# Only this laptop can open the app.
+address = "localhost"
+headless = false
+showEmailPrompt = false
+maxUploadSize = 200
+
+[client]
+# Hides the Deploy button: this app is meant to stay on the laptop.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#b3541e"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f7f3ef"
+textColor = "#2b2320"
