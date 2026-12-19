@@ -261,7 +261,7 @@ def report_markdown(summary: dict, actions: list[str], method: str) -> str:
         out += ["", "## What customers said", ""]
         for theme, quotes in summary["quotes"].items():
             out.append(f"**{theme}**")
-            out += [""] + [f"> {escape_markdown(q['text'])} ({q['source']}{'' if pd.isna(q['rating']) else f', {q['rating']:g}★'})\n" for q in quotes]
+            out += [""] + [f"> {escape_markdown(q['text'])} ({q['source']}{'' if pd.isna(q['rating']) else ', {:g}★'.format(q['rating'])})\n" for q in quotes]
     source = "Written by the local AI model. Check before acting." if method == "ai" else "Standard suggestions, because the AI model was not used."
     out += ["", "## Suggested actions", ""] + [f"{i}. {escape_markdown(a)}" for i, a in enumerate(actions, start=1)] + ["", f"_{source}_", ""]
     return "\n".join(out)
