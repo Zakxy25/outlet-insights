@@ -38,7 +38,7 @@ def test_connection_blocks_by_itself_when_the_text_check_is_bypassed(empty_db, s
 
 def test_file_is_read_only_even_without_the_authorizer(empty_db):
     conn = open_restricted(empty_db)
-    conn.set_authorizer(None)
+    conn.set_authorizer(lambda *_: sqlite3.SQLITE_OK)  # None is only accepted from Python 3.11
     with pytest.raises(sqlite3.OperationalError, match="readonly"):
         conn.execute("DELETE FROM sales")
     conn.close()
